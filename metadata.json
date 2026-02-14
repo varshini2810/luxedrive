@@ -1,0 +1,7 @@
+{
+  "name": "LuxeDrive - Premium Car Dealership",
+  "description": "A high-end car dealership landing page featuring interactive 3D car showcases, advanced filtering, and a sleek, modern UI/UX design.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
